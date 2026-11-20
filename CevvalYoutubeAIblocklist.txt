@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Cevval YouTube AI Music Blocklist
 ! Description: Block AI-generated music spam from appearing in youtube search results
-! Last updated: 2026-10-05
+! Last updated: 2026-11-20
 ! Expires: 1 week (update frequency)
 ! Homepage: https://github.com/cevvalkoala/CevvalYoutubeAIBlocklist/tree/main
 ! Maintained by CevvalKoala
@@ -2016,3 +2016,37 @@ youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="UCDCb
 youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="@ai_anime_and_music"])
 youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="UCWMdglvTgftjab7PvDzc9eg"])
 youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="@aellis-create"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="UCQGvdD8RxqlNPqBZ18jZ4EA"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="@CANRE-ONE_Music"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="UCXLsmd8BmLcAcR8OtVpeekA"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="@azelofi"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="UCLwqDEUSL86AdiM-9a4CHow"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="@CairoNocturne-k3z"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="UCQpZjoFeUGB0ffTiwCoQeHA"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="@VelaNoire-n3q"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="UCx7HjzIvv8xgBHhEw4teATA"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="@WhisperingSpirit-0"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="UCJ3i876_RfeXEFpbwJ9t0gA"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="@DeepItaliano"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="UCi_cwGDH2veaVla37TD4www"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="@Makamn%C3%A2me"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="UCheZezCIvVEr6ioboM3jeOw"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="@MindFrequency25"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="UCTOyjJYsWItgrPqN3Ojz3aw"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="@SufiHorizonAudio"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="UCD21Y8VO3PTguEmZTVXeMRg"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="UCfHr4TT9xKAgHaxOqQLBcxA"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="@anatoliandeephousemusic"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="UCgY8s8o7hOUjF7Fn30esN8g"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="@Anadolu-Skytrip"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="@KTOMusic"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="UCp8jjpcIJmqClY39-BRnGCQ"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="@EchoesAnatoliaCelestial"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="UCN41kPCAxEdAgoPCR0a4Rsg"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="@basbariton"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="UCFWvBqyTO7p4g2kyvoN0NzA"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="@OzmoonMusic"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="UCUv6q1BNMbe3flk62waugsQ"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="@wllts"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="UCFRPqAjOrA3RZGEQK1Kuz1w"])
+youtube.com##:is(ytd-video-renderer, ytd-grid-video-renderer):has(a[href*="@TarikMusicGroupTMG"])
